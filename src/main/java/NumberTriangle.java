@@ -143,6 +143,7 @@ public class NumberTriangle {
                 }
             } else {
                 top = currentRow[0];
+            // the previous row is empty which means that this row is the top
             }
 
             prevRow = currentRow;
